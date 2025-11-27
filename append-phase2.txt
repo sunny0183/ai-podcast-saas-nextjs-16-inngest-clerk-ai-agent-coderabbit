@@ -1,0 +1,15 @@
+
+
+#### 7.2 Unit Tests (Optional)
+
+Create tests for:
+- Tier validation logic
+- Plan feature gating  
+- File size/duration limits
+- Project count limits
+
+---
+
+## Phase 2: Azure Migration
+
+See complete Phase 2 implementation in the updated copilot-instructions.md file with all 8 steps covering Azure Table Storage, Azure Blob Storage, Custom OTP Auth, Azure Queue, Worker Process, UI Polling, Environment Variables, Deployment, and Testing.
